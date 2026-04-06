@@ -1,0 +1,48 @@
+# ==========================================
+# MacOS System Files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+.DocumentRevisions-V100
+.Spotlight-V100
+.Trashes
+*.icloud
+
+# ==========================================
+# Python
+# ==========================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# ==========================================
+# IDEs (VS Code, IntelliJ, PyCharm)
+# ==========================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (PyCharm / IntelliJ)
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# ==========================================
+# Extras / Environment
+# ==========================================
+.env
+.env.local
+.env.*.local
